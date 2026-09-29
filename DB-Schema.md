@@ -23,6 +23,6 @@ updated_at
 
 group_member_id PK | 
 group_id FK | 
-user_id FK 
+user_id FK |
 Role 
 
