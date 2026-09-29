@@ -1,11 +1,25 @@
-## [DB diagram url](https://dbdiagram.io/d/MessageLine-6abaa3475869425612bae511)
+## [DB diagram url](https://dbdesigner.page.link/VtHNST7XxxyoXtg27)
 
 ## USER Table
 
-user_id |
+user_id PK |
 name |
 email |
 password_hash |
 avatar_url |
 created_at |
 updated_at
+
+## GROUP Table
+
+group_id PK |
+created_by FK |
+name |
+description |
+created_at |
+updated_at
+
+## GROUP_MEMBERS Table
+
+group_member_id PK | 
+
