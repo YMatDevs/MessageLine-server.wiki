@@ -22,4 +22,7 @@ updated_at
 ## GROUP_MEMBERS Table
 
 group_member_id PK | 
+group_id FK | 
+user_id FK 
+Role 
 
