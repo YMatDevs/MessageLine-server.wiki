@@ -10,6 +10,18 @@ avatar_url |
 created_at |
 updated_at
 
+## Pending Registration Table
+
+id |
+name |
+email |
+password_hash |
+registration_token |
+expires_at |
+created_at |
+updated_at
+
+
 ## GROUP Table
 
 group_id PK |
