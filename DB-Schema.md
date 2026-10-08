@@ -16,8 +16,11 @@ id |
 name |
 email |
 password_hash |
-registration_token |
-expires_at |
+otp_hash |
+otp_expires_at |
+otp_attempts |
+otp_verifies_at |
+registration_expires_at |
 created_at |
 updated_at
 
