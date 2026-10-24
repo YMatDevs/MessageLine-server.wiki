@@ -34,7 +34,8 @@ description |
 created_at |
 updated_at
 
-##Conversation Table
+## Conversation Table
+
 consersation_id PK |
 conversation_type ENUM(DIRECT , GROUP) |
 group_id FK nullable
