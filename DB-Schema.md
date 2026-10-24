@@ -34,10 +34,29 @@ description |
 created_at |
 updated_at
 
-## GROUP_MEMBERS Table
+##Conversation Table
+consersation_id PK |
+conversation_type ENUM(DIRECT , GROUP) |
+group_id FK nullable
+created_by FK |
+created_at |
+updated_at 
 
-group_member_id PK | 
-group_id FK | 
+## Conversation_Participants Table
+
+conversation_participants_id PK | 
+conversation_id FK | 
 user_id FK |
-Role 
+created_at |
+updated_at
+
+## Message Table
+
+message_id PK |
+conversation_id FK |
+sender_id FK |
+content |
+created_at |
+updated_at
+
 
