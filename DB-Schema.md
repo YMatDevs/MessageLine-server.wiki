@@ -28,7 +28,6 @@ updated_at
 ## GROUP Table
 
 group_id PK |
-created_by FK |
 name |
 description |
 created_at |
@@ -38,7 +37,7 @@ updated_at
 
 consersation_id PK |
 conversation_type ENUM(DIRECT , GROUP) |
-group_id FK nullable
+group_id FK nullable | 
 created_by FK |
 created_at |
 updated_at 
